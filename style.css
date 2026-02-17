@@ -1,0 +1,49 @@
+h1 {
+  text-align: center;
+}
+h3 {
+  text-align: center;
+}
+h2 {
+  text-align: center;
+}
+
+
+div {
+   height:200px;
+  width:200px;
+  display:inline-block;
+  margin:20px;
+  border:3px solid black;
+  border-radius: 5%;
+  
+}
+.o {
+background-color: blueviolet;
+position: relative;
+left:350px;
+
+}
+.t {
+    background-color:chocolate;
+    position: relative;
+left:350px;
+}
+.th {
+  background-color: aquamarine;
+  position: relative;
+left:350px;
+}
+.f {
+  background-color: cornflowerblue;
+  position: relative;
+left:350px;
+}
+
+.flash {
+  background-color: white;
+}
+
+.userflash {
+  background-color: green;
+}
